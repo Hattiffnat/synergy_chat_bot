@@ -1,0 +1,9 @@
+[project]
+name = "synergy-chat-bot"
+version = "0.1.0"
+description = "Простой чат-бот для ответа на вопросы пользователей с использованием spaCy."
+requires-python = ">=3.8"
+
+[dependencies]
+spacy = "^3.8.14"
+ru-core-news-sm = { url = "https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl" }
